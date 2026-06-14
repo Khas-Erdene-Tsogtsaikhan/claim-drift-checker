@@ -1,0 +1,15 @@
+{
+  "url": "https://example.test/education/metro-language-academy",
+  "rawText": "Metro Language Academy offers evening Spanish, Mandarin, and French classes for adults. Placement tests are free, class sizes are capped at 12 students, and online make-up sessions are included with every eight-week course.",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Course",
+      "name": "Adult Language Classes",
+      "provider": {
+        "@type": "Organization",
+        "name": "Metro Language Academy"
+      }
+    }
+  ]
+}

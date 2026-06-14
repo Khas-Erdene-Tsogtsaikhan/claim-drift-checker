@@ -1,0 +1,11 @@
+{
+  "url": "https://example.test/energy/pine-state-solar",
+  "rawText": "Pine State Solar designs rooftop solar systems and battery backup packages for homes in Maine. The team provides a production estimate before contract signing and coordinates utility interconnection paperwork. Installations include panel monitoring for the first year.",
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Pine State Solar",
+    "url": "https://example.test/energy/pine-state-solar",
+    "address": "Portland, ME"
+  }
+}

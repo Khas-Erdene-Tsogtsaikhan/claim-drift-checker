@@ -1,0 +1,16 @@
+{
+  "url": "https://example.test/services/evergreen-roofing",
+  "rawText": "Evergreen Roofing installs asphalt and metal roofs for residential homes across Portland. The company offers a 10-year workmanship warranty, free storm-damage inspections, and emergency leak repairs within 24 hours. Financing is available for qualifying homeowners.",
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Evergreen Roofing",
+    "url": "https://example.test/services/evergreen-roofing",
+    "telephone": "+1-503-555-0188",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Portland",
+      "addressRegion": "OR"
+    }
+  }
+}

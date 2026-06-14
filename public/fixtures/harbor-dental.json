@@ -1,0 +1,15 @@
+{
+  "url": "https://example.test/clinics/harbor-dental",
+  "rawText": "Harbor Dental provides family dentistry, same-day crowns, and clear aligner consultations in Tacoma. New patients can book online, and most major PPO insurance plans are accepted. The clinic lists Saturday appointments from 9 AM to 1 PM.",
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "name": "Harbor Dental",
+    "url": "https://example.test/clinics/harbor-dental",
+    "telephone": "+1-253-555-0142",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Tacoma",
+      "addressRegion": "WA"
+    }
+  }
+}
